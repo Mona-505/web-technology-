@@ -37,7 +37,7 @@ let input = 'name'
     //console.log(user.fullname.userfullname.lname)
     console.log(object.keys[user])
 */
-
+ // this is for github check@@@@@@@@@@@
     //using js object constructor
  
 function Person(eid,ename,salary){   
